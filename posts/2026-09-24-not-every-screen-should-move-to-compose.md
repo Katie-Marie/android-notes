@@ -70,7 +70,7 @@ One of our settings pages used to be XML, inflated when the app started. Its rep
 
 In Compose, that page is only composed while its tab is open, and the listener's registration went with it. Until someone opened the tab, nothing was listening. The page's state went stale, and a guard that compared against the stale value made one of the dropdowns impossible to change. The fix was to stop depending on the timing: the setters now update the page's state themselves, and the listener is registered when the repository is created rather than when the page is shown.
 
-That's the same shape as the [SharedPreferences post](2026-05-15-shared-prefs-listener.md): the listener works, and the assumption about **when** it's registered is wrong. XML inflated the page up front and hid that. In Compose, a tab's content only exists while the tab is showing. That's usually what you want, and it will find every place that depended on the old timing.
+XML inflated the page up front, which hid that dependency. In Compose, a tab's content only exists while the tab is showing. That's usually what you want, and it will find every place that depended on the old timing.
 
 ## Which screens to move
 
