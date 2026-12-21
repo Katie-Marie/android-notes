@@ -18,6 +18,10 @@ More about me at [katie-marie.github.io](https://katie-marie.github.io).
 
 - [2026-09-24 - Not every screen should move to Compose](posts/2026-09-24-not-every-screen-should-move-to-compose.md)
 
+### Swift for Android developers
+
+- [2026-12-21 - Value types vs reference types](posts/2026-12-21-swift-value-vs-reference-types.md)
+
 ### Hardware integration
 
 - [2026-09-23 - `adb tcpip` drops the transport you're about to read from](posts/2026-09-23-adb-tcpip-drops-the-transport.md)
