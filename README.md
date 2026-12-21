@@ -22,6 +22,7 @@ More about me at [katie-marie.github.io](https://katie-marie.github.io).
 
 - [2026-12-21 - Value types vs reference types](posts/2026-12-21-swift-value-vs-reference-types.md)
 - [2026-12-21 - Closures, ARC and `[weak self]`](posts/2026-12-21-swift-closures-and-weak-self.md)
+- [2026-12-22 - `async/await` and the main thread](posts/2026-12-22-swift-async-await.md)
 
 ### Hardware integration
 
